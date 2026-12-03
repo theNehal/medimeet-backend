@@ -40,3 +40,4 @@ build/
 application.properties
 *.txt
 .ps1
+build.log
